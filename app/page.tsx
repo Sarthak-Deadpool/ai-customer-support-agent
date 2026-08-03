@@ -1,13 +1,29 @@
-import Image from "next/image";
+"use client";
+
+import { useState } from "react";
+import ChatWindow from "@/components/chat/ChatWindow";
+import ReasoningLogs from "@/components/dashboard/ReasoningLogs";
+import { ChatResponse } from "@/types/chat";
 
 export default function Home() {
+  const [response, setResponse] =
+    useState<ChatResponse | null>(null);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-       <h1>
-        Welcome to ai customer Support 
-       </h1>
-      </main>
-    </div>
+    <main className="min-h-screen bg-slate-100 p-6">
+      <div className="mb-4">
+        <h1 className="gradient-title text-3xl font-extrabold">
+          AI Customer Support Agent
+        </h1>
+      </div>
+
+      <div className="grid gap-6 lg:grid-cols-3">
+        <div className="lg:col-span-2">
+          <ChatWindow setResponse={setResponse} />
+        </div>
+
+        <ReasoningLogs response={response} />
+      </div>
+    </main>
   );
 }
