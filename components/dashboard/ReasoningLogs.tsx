@@ -32,19 +32,25 @@ export default function ReasoningLogs({
                         <div className="space-y-5">
                             {/* Decision */}
                             <div>
-                                <h3 className="mb-2 font-semibold">Final Decision</h3>
+                                {response.validation && (
+                                    <div>
+                                        <h3 className="mb-2 font-semibold">
+                                            Final Decision
+                                        </h3>
 
-                                <Badge
-                                    className={
-                                        response.validation?.approved
-                                            ? "bg-green-600"
-                                            : "bg-red-600"
-                                    }
-                                >
-                                    {response.validation?.approved
-                                        ? "APPROVED"
-                                        : "DENIED"}
-                                </Badge>
+                                        <Badge
+                                            className={
+                                                response.validation.approved
+                                                    ? "bg-green-600"
+                                                    : "bg-red-600"
+                                            }
+                                        >
+                                            {response.validation.approved
+                                                ? "APPROVED"
+                                                : "DENIED"}
+                                        </Badge>
+                                    </div>
+                                )}
                             </div>
 
                             {/* Logs */}

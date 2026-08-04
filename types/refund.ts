@@ -1,8 +1,6 @@
-
-
-
+/** @format */
 
 export interface RefundDecision {
-    approved: boolean;
-    reason: string;
+  approved: boolean;
+  reason: string;
 }

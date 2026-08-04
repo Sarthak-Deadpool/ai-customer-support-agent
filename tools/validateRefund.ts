@@ -2,7 +2,6 @@
 
 import { Order } from "@/types/order";
 import { ValidationCheck, ValidationResult } from "@/types/validation";
-import { check } from "zod";
 
 export function validateRefund(order: Order): ValidationResult {
   const checks: ValidationCheck[] = [];

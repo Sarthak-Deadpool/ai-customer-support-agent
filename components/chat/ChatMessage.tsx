@@ -16,8 +16,8 @@ export default function ChatMessage({
         >
             <div
                 className={`max-w-[80%] rounded-2xl px-5 py-4 shadow-md whitespace-pre-wrap ${isUser
-                        ? "bg-blue-600 text-white"
-                        : "bg-white border border-gray-200"
+                    ? "bg-blue-600 text-white"
+                    : "bg-white border border-gray-200"
                     }`}
             >
                 <div className="mb-2 text-xs font-semibold opacity-70">

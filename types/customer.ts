@@ -1,10 +1,8 @@
-
-
+/** @format */
 
 export interface Customer {
-    customerId: string;
-    name: string;
-    email: string;
-    phone: string;
-    
+  customerId: string;
+  name: string;
+  email: string;
+  phone: string;
 }

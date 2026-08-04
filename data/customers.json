@@ -3,120 +3,90 @@
     "customerId": "CUS001",
     "name": "John Smith",
     "email": "john.smith@example.com",
-    "phone": "+1-555-1001",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1001"
   },
   {
     "customerId": "CUS002",
     "name": "Emma Johnson",
     "email": "emma.johnson@example.com",
-    "phone": "+1-555-1002",
-    "membership": "Silver",
-    "accountStatus": "Active"
+    "phone": "+1-555-1002"
   },
   {
     "customerId": "CUS003",
     "name": "Michael Brown",
     "email": "michael.brown@example.com",
-    "phone": "+1-555-1003",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1003"
   },
   {
     "customerId": "CUS004",
     "name": "Sophia Davis",
     "email": "sophia.davis@example.com",
-    "phone": "+1-555-1004",
-    "membership": "Bronze",
-    "accountStatus": "Active"
+    "phone": "+1-555-1004"
   },
   {
     "customerId": "CUS005",
     "name": "William Miller",
     "email": "william.miller@example.com",
-    "phone": "+1-555-1005",
-    "membership": "Silver",
-    "accountStatus": "Active"
+    "phone": "+1-555-1005"
   },
   {
     "customerId": "CUS006",
     "name": "Olivia Wilson",
     "email": "olivia.wilson@example.com",
-    "phone": "+1-555-1006",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1006"
   },
   {
     "customerId": "CUS007",
     "name": "James Moore",
     "email": "james.moore@example.com",
-    "phone": "+1-555-1007",
-    "membership": "Bronze",
-    "accountStatus": "Suspended"
+    "phone": "+1-555-1007"
   },
   {
     "customerId": "CUS008",
     "name": "Ava Taylor",
     "email": "ava.taylor@example.com",
-    "phone": "+1-555-1008",
-    "membership": "Silver",
-    "accountStatus": "Active"
+    "phone": "+1-555-1008"
   },
   {
     "customerId": "CUS009",
     "name": "Benjamin Anderson",
     "email": "ben.anderson@example.com",
-    "phone": "+1-555-1009",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1009"
   },
   {
     "customerId": "CUS010",
     "name": "Charlotte Thomas",
     "email": "charlotte.thomas@example.com",
-    "phone": "+1-555-1010",
-    "membership": "Bronze",
-    "accountStatus": "Active"
+    "phone": "+1-555-1010"
   },
   {
     "customerId": "CUS011",
     "name": "Daniel Jackson",
     "email": "daniel.jacksonh@example.com",
-    "phone": "+1-555-1011",
-    "membership": "Silver",
-    "accountStatus": "Active"
+    "phone": "+1-555-1011"
   },
   {
     "customerId": "CUS012",
     "name": "Mia White",
     "email": "mia.white@example.com",
-    "phone": "+1-555-1012",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1012"
   },
   {
     "customerId": "CUS013",
     "name": "Ethan Harris",
     "email": "ethan.harris@example.com",
-    "phone": "+1-555-1013",
-    "membership": "Bronze",
-    "accountStatus": "Active"
+    "phone": "+1-555-1013"
   },
   {
     "customerId": "CUS014",
     "name": "Amelia Martin",
     "email": "amelia.martin@example.com",
-    "phone": "+1-555-1014",
-    "membership": "Silver",
-    "accountStatus": "Active"
+    "phone": "+1-555-1014"
   },
   {
     "customerId": "CUS015",
     "name": "Lucas Thompson",
     "email": "lucas.thompson@example.com",
-    "phone": "+1-555-1015",
-    "membership": "Gold",
-    "accountStatus": "Active"
+    "phone": "+1-555-1015"
   }
 ]

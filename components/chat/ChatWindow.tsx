@@ -17,8 +17,15 @@ export default function ChatWindow({ setResponse }: ChatWindowProps) {
         {
             id: crypto.randomUUID(),
             role: "assistant",
-            content:
-                "Hello! I'm your AI Customer Support Agent.\n\nEnter your refund request with an Order ID.\n\nExample:\n'I want a refund for ORD1001'",
+            content: `Hello!
+I'm your AI Customer Support Agent.
+I can help you with:
+
+1. Processing refund requests
+2. Checking refund eligibility
+3. Explaining refund policies
+
+How can I help you today?`
         },
     ]);
 
@@ -110,7 +117,7 @@ export default function ChatWindow({ setResponse }: ChatWindowProps) {
                         {loading && (
                             <ChatMessage
                                 role="assistant"
-                                content="🧠 AI is analyzing refund policy..."
+                                content="AI is analyzing refund policy..."
                             />
                         )}
 

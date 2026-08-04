@@ -1,8 +1,7 @@
-
-
+/** @format */
 
 export interface Order {
-    orderId: string;
+  orderId: string;
   customerId: string;
   product: string;
   category: string;

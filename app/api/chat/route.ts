@@ -2,7 +2,6 @@
 
 import { NextRequest, NextResponse } from "next/server";
 import { refundAgent } from "@/agents/refundAgent";
-import { error } from "console";
 
 export async function POST(req: NextRequest) {
   try {

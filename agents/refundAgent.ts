@@ -8,19 +8,10 @@ import { getCustomer } from "@/tools/getCustomer";
 import { getRefundPolicy } from "@/tools/getRefundPolicy";
 import { validateRefund } from "@/tools/validateRefund";
 
+import { classifyIntent } from "./intentClassifier";
+import { conversationAgent } from "./conversationAgent";
+
 export async function refundAgent(userMessage: string) {
-  const match = userMessage.match(/ORD\d+/i);
-
-  if (!match) {
-    return {
-      success: false,
-      reply: "Please provide a valid Order ID (example: ORD1001).",
-      logs: [],
-    };
-  }
-
-  const orderId = match[0].toUpperCase();
-
   const logs: string[] = [];
 
   const log = (message: string) => {
@@ -33,6 +24,75 @@ export async function refundAgent(userMessage: string) {
       })} • ${message}`,
     );
   };
+
+  const intent = await classifyIntent(userMessage);
+
+  switch (intent) {
+    case "GREETING":
+      log("Greeting detected");
+      return {
+        success: true,
+        reply: await conversationAgent(userMessage),
+        logs,
+      };
+
+    case "HELP":
+      log("Help request detected");
+      return {
+        success: true,
+        reply: await conversationAgent(userMessage),
+        logs,
+      };
+
+    case "POLICY":
+      const policy = getRefundPolicy();
+
+      const completion = await groq.chat.completions.create({
+        model: "llama-3.3-70b-versatile",
+        messages: [
+          {
+            role: "system",
+            content: `Answer ONLY using this refund policy.
+
+${policy}
+`,
+          },
+          {
+            role: "user",
+            content: userMessage,
+          },
+        ],
+      });
+      log("Policy request");
+      return {
+        success: true,
+        reply: completion.choices[0].message.content,
+        logs,
+      };
+    case "UNKNOWN":
+      log("Unknow request");
+      return {
+        success: true,
+        reply: await conversationAgent(userMessage),
+        logs,
+      };
+    case "REFUND":
+      log("Refund request");
+      break;
+  }
+
+  const match = userMessage.match(/ORD\d+/i);
+
+  if (!match) {
+    return {
+      success: false,
+      reply:
+        "I'd be happy to help with your refund. Please provide your Order ID (e.g. ORD1001).",
+      logs,
+    };
+  }
+
+  const orderId = match[0].toUpperCase();
 
   log(`Searching order: ${orderId}`);
 
