@@ -26,10 +26,9 @@ The application simulates a real-world customer support workflow by combining AI
 
 ## Demo
 
-**Loom / Google Drive Video**
+**Loom**
 
-> _Add your demo link here_
-
+>https://www.loom.com/share/59e42452bb004bca9a2528972ee7fcb8
 ---
 
 ## Architecture
